@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1188,
+  "structure": "umbrella",
+  "slug": "bottomlinefinance-158",
+  "project": "private-lending-australia-d237f5611fbc69e6b323159437e311110966e",
+  "parent_t1_ref": "bottomlinefinance-012",
+  "node_role": "buffer",
+  "money_target": "bottomlinefinance.com.au",
+  "primary_kw": "private lending australia",
+  "intended_url": "https://sitesau.github.io/bottomlinefinance-158/",
+  "tier": "T2",
+  "writeback_nonce": "bb4f3fe0fdf28c48",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/private-lending-australia-012/",
+      "anchor": "Private Lending Australia: A Practical Funding Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
